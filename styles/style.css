@@ -21,9 +21,17 @@
   text-decoration: none;
 }
 
+.header__logo-image {
+  display: block;
+}
+
+.no-letter-spacing {
+  letter-spacing: 0;
+}
+
 .header__logo {
   display: block;
-  width: 148px;
+  width: 136px;
 }
 
 .address {
@@ -251,3 +259,5 @@
   display: block;
   width: 48px;
 }
+
+
